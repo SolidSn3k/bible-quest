@@ -1,0 +1,16 @@
+{
+  "name": "Bible Quest: Genesis",
+  "short_name": "Bible Quest",
+  "description": "A Zelda-style pixel adventure through Genesis: Creation, Eden, Kayin and Hevel, and Noach's Ark.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#1a1222",
+  "theme_color": "#1a1222",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
